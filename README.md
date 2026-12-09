@@ -9,4 +9,9 @@ Serve this repository with `python -m http.server 8000`. Deploy the repository r
 Progress is saved locally per browser, not synced across devices. Photos retain their original PNG bytes inside SVG wrappers for text-based GitHub publishing. Verify photo usage rights for public distribution; no endorsement implied.
 
 ## Verification
-Original V5 passed mobile-sized rendering and scripted check-in/gallery tests. Hosted adaptation and physical-phone gestures still require verification. Production deployment pending.
+Original V5 passed mobile-sized rendering and scripted check-in/gallery tests. Hosted adaptation and physical-phone gestures still require verification. Vercel production deployment verified READY. Public HTTP access and hosted interaction tests remain unverified.
+
+## Production
+https://daily-discipline-eta.vercel.app/
+
+Source: https://github.com/Darshan-88/daily-discipline
